@@ -1,0 +1,34 @@
+import {
+  Edit,
+  SimpleForm,
+  TextInput,
+  NumberInput,
+  BooleanInput,
+  SelectInput,
+  required,
+  minValue,
+} from "react-admin";
+
+export const EmployeeEdit = () => (
+  <Edit redirect="list">
+    <SimpleForm>
+      <TextInput source="name" validate={required()} />
+      <TextInput source="firstName" validate={required()} />
+      <TextInput source="email" validate={required()} />
+
+      <SelectInput
+        source="department"
+        choices={[
+          { id: "Informatique", name: "Informatique" },
+          { id: "Marketing", name: "Marketing" },
+          { id: "RH", name: "RH" },
+          { id: "Finance", name: "Finance" },
+        ]}
+        validate={required()}
+      />
+
+      <NumberInput source="salary" validate={[required(), minValue(1500)]} />
+      <BooleanInput source="active" />
+    </SimpleForm>
+  </Edit>
+);

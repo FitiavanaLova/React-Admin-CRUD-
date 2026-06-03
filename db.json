@@ -1,0 +1,49 @@
+{
+  "employees": [
+    {
+      "id": 2,
+      "name": " Dupont",
+      "firstName": "Bob",
+      "email": "bob@company.com",
+      "department": "Marketing",
+      "salary": 40000,
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": " Nguyen",
+      "firstName": "Clara",
+      "email": "clara@company.com",
+      "department": "RH",
+      "salary": 25000,
+      "active": false
+    },
+    {
+      "active": true,
+      "name": "Fy",
+      "firstName": "Lova",
+      "email": "hei.fitiavana@gmail.com",
+      "department": "Finance",
+      "salary": 50000,
+      "id": 4
+    },
+    {
+      "active": true,
+      "name": "Koto",
+      "email": "key@mail.com",
+      "department": "Marketing",
+      "salary": 5000,
+      "firstName": "kely",
+      "id": 5
+    },
+    {
+      "active": false,
+      "name": "RABE",
+      "firstName": "koto",
+      "email": "koto@mail.com",
+      "department": "RH",
+      "salary": 2000,
+      "id": 6
+    }
+  ]
+}
