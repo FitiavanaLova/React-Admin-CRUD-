@@ -1,20 +1,34 @@
-import { Admin, ListGuesser, Resource } from "react-admin";
+import { Admin, Resource } from "react-admin";
 import { dataProvider } from "./dataProvider";
 
-import { EmployeeList } from "./employees";
-import { EmployeeCreate } from "./EmployeeCreate";
-import { EmployeeEdit } from "./EmployeeEdit";
-import { EmployeeShow } from "./EmployeeShow";
+import { EmployeeList } from "./employees/employees";
+import { EmployeeCreate } from "./employees/EmployeeCreate";
+import { EmployeeEdit } from "./employees/EmployeeEdit";
+import { EmployeeShow } from "./employees/EmployeeShow";
 
+import { InternList } from "./interns/interns";
+import { InternCreate } from "./interns/internCreated";
+import { InternEdit } from "./interns/internsEdit";
+import { InternShow } from "./interns/internsShow";
+import Dashboard from "./Dashboard";
 
 export const App = () => (
-  <Admin dataProvider={dataProvider}>
-    <Resource
-      name="employees"
-      list={EmployeeList}
-      create={EmployeeCreate}
-      edit={EmployeeEdit}
-      show={EmployeeShow}
-    />
-  </Admin>
+    <Admin dataProvider={dataProvider}
+     dashboard={Dashboard}>
+        <Resource
+            name="employees"
+            list={EmployeeList}
+            create={EmployeeCreate}
+            edit={EmployeeEdit}
+            show={EmployeeShow}
+        />
+
+        <Resource
+            name="interns"
+            list={InternList}
+            create={InternCreate}
+            edit={InternEdit}
+            show={InternShow}
+        />
+    </Admin>
 );

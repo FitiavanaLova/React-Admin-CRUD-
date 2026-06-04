@@ -1,13 +1,8 @@
 {
   "employees": [
     {
-      "id": 2,
-      "name": " Dupont",
-      "firstName": "Bob",
-      "email": "bob@company.com",
-      "department": "Marketing",
-      "salary": 40000,
-      "active": true
+      "active": false,
+      "id": 2
     },
     {
       "id": 3,
@@ -38,11 +33,75 @@
     },
     {
       "active": false,
-      "name": "RABE",
-      "firstName": "koto",
-      "email": "koto@mail.com",
-      "department": "RH",
-      "salary": 2000,
+      "id": 6
+    }
+  ],
+  "interns": [
+    {
+      "id": 1,
+      "name": "Mira",
+      "firstName": "kely",
+      "description": "Description du stage 1",
+      "duration": "3 mois",
+      "email": "kely@mail.com",
+      "department": "Marketing",
+      "mentorId": 4,
+      "salary": true,
+      "value": 5005,
+      "active": true
+    },
+    {
+      "salary": true,
+      "active": true,
+      "name": "Fitiavana",
+      "firstName": "Lova",
+      "email": "hei.fitiavana@gmail.com",
+      "description": "stage fotsn",
+      "duration": "9mois",
+      "mentorId": 5,
+      "value": 50000,
+      "id": 2
+    },
+    {
+      "salary": false,
+      "active": true,
+      "name": "Mora",
+      "firstName": "Mira",
+      "email": "Mirga@gmail.com",
+      "description": "stage fotsn",
+      "duration": "6 mois",
+      "mentorId": 3,
+      "value": null,
+      "id": 3
+    },
+    {
+      "salary": false,
+      "active": false,
+      "name": "Finaritra",
+      "firstName": "Kely",
+      "email": "kely@gmail.com",
+      "description": "stage stage",
+      "duration": "4 mois",
+      "mentorId": 2,
+      "value": null,
+      "id": 4
+    },
+    {
+      "salary": true,
+      "active": false,
+      "name": "Lanto ",
+      "firstName": "niaina",
+      "email": "Lanto@gmail.com",
+      "description": "stage de L3",
+      "duration": "6 mois",
+      "mentorId": 5,
+      "value": 46512,
+      "id": 5
+    },
+    {
+      "firstName": "Lovanirina",
+      "name": "tolo",
+      "mentorId": 5,
       "id": 6
     }
   ]
